@@ -1,10 +1,10 @@
 # Supplier-Selection-Using-Linear-Point-Metrics
-This model describes suppliers selection using unweighted factors. It is used in occasions when all factors considered in the selection are of equal importance. Mostly utilized when a huge number of  unfavorable suppliers are to be filtered off, leaving only ones with the closest metrics to the ideal supplier from an initial bulky bid
+This model describes suppliers selection using equally weighted factors. It is used in occasions when all factors considered in the selection are of equal importance. Mostly utilized when a huge number of less favorable suppliers are to be filtered off in initial analysis, leaving only the ones with the closest metrics to the ideal supplier point, for thorough analysis and final suppliers selection, in an initial huge list of bids.
 
 #DATA
 The Dataset is a 80 bidder procurement dataset centered on 5-Ply Heavy Duty Corrugated Export Cartons.
 
-#Stages
+#STAGES
 1 - Quantitative Linear Point scoring
 The goal is to evaluate the submitted numerical bids in each region and shortlist the top favorites in each region
 2 - Qualitative and Resilience Screening
