@@ -1,13 +1,13 @@
 #QUALITATIVE ANALYSIS
 The suppliers with the best quantitative points, closest to the ideal supplier is ranked in descending order as showed in the analytics program output.
-However, care should be taken in assigning quantities as some suppliers has low plant power resilience against grid outages which can affects orders, 
+However, care should be taken in assigning quantities, as some suppliers has NO or UNDEDICATED plant power resilience against grid outages which can affects orders, 
 order quantities, reliability and overall risk to the supplier chain. Also, a number of the suppliers has no Quality Management System Certification, 
 additional effort will be required for vetting and stricter inspection of supplies. Goal Programming or Other Supply chain distribution analysis methods
 can be used to assign quantities to these suppliers to manage these Quantitative and Qualitative Trade-offs.
 "GOAL PROGRAMMING" IS BEYOND THE SCOPE OF THIS PROJECT 
 
 #Suppliers Selection at the North
-Supplier SUP008 has the best Quantitative point a QMS Certified but poor power power resilience against outages, just as SUP008, SUP003 has the same qualitative classification. The supplier with the third best quantitative point fall shorts of both quanlitative factors.
+Supplier SUP008 has the best Quantitative point a QMS Certified but poor power resilience against outages, just as SUP008, SUP003 has the same qualitative classification. The supplier with the third best quantitative point fall shorts of both quanlitative factors.
 However, both supplier SUP001 and SUP014 which ranked 4th and 5th on the quantitative list have the ideal qualitative clasiification, Also, care must be taken in assigning quantities to these suppliers considering quantitative factors such as costs and Defects Parts Per Million 
 
 #Suppliers Selection at the East
