@@ -8,6 +8,6 @@ The Dataset is a 80 bidder procurement dataset centered on 5-Ply Heavy Duty Corr
 1 - Quantitative Linear Point scoring
 The goal is to evaluate the submitted numerical bids in each region and shortlist the top favorites in each region
 2 - Qualitative and Resilience Screening
-After the quantitative linear point scoring, ISO 9001 status, and backup power status, are to be factored to lock in the strongest per region
+After the quantitative linear point scoring, ISO 9001 status, and backup power status, are factored to lock in the strongest in each region
 
 
